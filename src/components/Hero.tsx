@@ -36,7 +36,7 @@ export const Hero: React.FC = () => {
 
               <p className="text-slate-300 text-sm sm:text-base leading-relaxed mb-6">
                 B.S. Electrical &amp; Computer Engineering student at the{' '}
-                <strong className="text-white font-semibold">University of Washington</strong> (Expected March 2028),
+                <strong className="text-white font-semibold">University of Washington</strong> (Expected June 2028),
                 focusing on RF circuit design, power electronics, analog signal conditioning, and scientific
                 computation. Experienced in electromagnetic simulation, SPICE modeling, and benchtop hardware testing.
               </p>
@@ -52,7 +52,7 @@ export const Hero: React.FC = () => {
                 </a>
 
                 <a
-                  href="./images/resume.pdf"
+                  href="./images/KAI_FRAZIER_RESUME.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-cyan-300 border border-cyan-900/60 hover:border-cyan-500/60 font-mono text-xs transition-all shadow-sm"
@@ -128,7 +128,7 @@ export const Hero: React.FC = () => {
                   <div className="text-slate-200 font-semibold text-sm">
                     B.S. Electrical &amp; Computer Engineering
                   </div>
-                  <div className="text-slate-400 text-xs">University of Washington · Expected March 2028</div>
+                  <div className="text-slate-400 text-xs">University of Washington · Expected June 2028</div>
                 </div>
 
                 <div className="pt-2 border-t border-slate-800/60">
@@ -145,7 +145,7 @@ export const Hero: React.FC = () => {
                 <div className="pt-2 border-t border-slate-800/60">
                   <span className="text-slate-500 uppercase tracking-wider text-[10px] block mb-1">Benchtop Instrumentation</span>
                   <div className="flex flex-wrap gap-1.5">
-                    {['Keysight DSOs', 'Arbitrary Function Gen.', 'VNA Vector Analyzers', '6½-Digit DMMs', 'SMD Soldering'].map((inst) => (
+                    {['Keysight DSOs', 'Arbitrary Function Gen.', 'VNA (EE 361 Lab)', '6½-Digit DMMs', 'SMD Soldering'].map((inst) => (
                       <span key={inst} className="px-2 py-0.5 rounded bg-[#060a14] border border-slate-800 text-slate-300">
                         {inst}
                       </span>
@@ -158,7 +158,7 @@ export const Hero: React.FC = () => {
                   <ul className="space-y-1 text-slate-300 text-[11px]">
                     <li className="flex items-center gap-1.5">
                       <CheckCircle2 className="w-3 h-3 text-cyan-400 shrink-0" />
-                      <span>Chebyshev hairpin synthesis &amp; S-parameter measurement</span>
+                      <span>Chebyshev hairpin synthesis &amp; S-parameter simulation</span>
                     </li>
                     <li className="flex items-center gap-1.5">
                       <CheckCircle2 className="w-3 h-3 text-cyan-400 shrink-0" />
@@ -175,7 +175,7 @@ export const Hero: React.FC = () => {
 
             <div className="pt-4 mt-4 border-t border-slate-800/80">
               <a
-                href="./images/resume.pdf"
+                href="./images/KAI_FRAZIER_RESUME.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full flex items-center justify-center gap-2 py-2 px-3 rounded-lg bg-cyan-950/70 hover:bg-cyan-900/70 border border-cyan-500/40 text-cyan-300 text-xs font-mono font-semibold transition-colors"
