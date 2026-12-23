@@ -36,7 +36,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, onMediaClick,
                   <Clock className="w-3 h-3 text-cyan-400 animate-pulse" />
                   Ongoing
                 </span>
-              ) : (
+              ) : project.status === 'completed' && (
                 <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[11px] font-mono font-medium uppercase tracking-wider text-slate-400 bg-slate-900 border border-slate-800">
                   <CheckCircle2 className="w-3 h-3 text-emerald-500" />
                   Completed
