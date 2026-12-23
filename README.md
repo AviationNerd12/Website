@@ -1,11 +1,12 @@
 # Kai Frazier — Electrical & Computer Engineering Portfolio
 
-A modern, high-tech React + TypeScript portfolio application for Kai Frazier (University of Washington ECE, Expected March 2028).
+A modern, high-tech React + TypeScript portfolio application for Kai Frazier (University of Washington ECE, Expected June 2028).
 
 ## Features
 
 - **Candidate Technical Profile**: Clean, executive summary highlighting UW ECE degree credentials, core EDA/simulation tools (Ansys HFSS, KiCad, LTspice), benchtop laboratory instrumentation, and direct resume download.
 - **Hardware & Simulation Showcases**:
+  - **Room Impulse Response Measurement** (undergraduate research, near-field and far-field acoustic tests).
   - **1090 MHz 4th-Order Chebyshev Microstrip Hairpin Filter** (Ansys HFSS, ADS-B bandpass, S-parameters).
   - **AC-to-DC Power Supply & Step-Up Boost Converter** (Keysight DSO low/high output captures, circuit schematic).
   - **3-Channel Analog Audio Mixing Console & Multi-Band Equalizer** (active filter topology, DSO waveform, measured Bode plot).
