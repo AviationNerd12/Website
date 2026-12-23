@@ -12,7 +12,7 @@ export interface ProjectItem {
   title: string;
   category: ProjectCategory;
   categoryLabel: string;
-  status: 'ongoing' | 'completed';
+  status?: 'ongoing' | 'completed';
   team?: string;
   description: string;
   specs: string;
