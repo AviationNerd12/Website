@@ -49,6 +49,20 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
 
 export const PROJECTS: ProjectItem[] = [
   {
+    id: 'room-impulse-response',
+    title: 'Room Impulse Response Measurement',
+    category: 'analog',
+    categoryLabel: 'Acoustics Research',
+    team: 'Undergraduate Research · Prof. James Ritcey',
+    description:
+      'Undergraduate research in the UW Department of Electrical & Computer Engineering measuring how a room responds to sound for a given source and microphone placement. Specified a portable acoustic measurement kit, ran near-field and far-field tests, and identified ceiling and floor reflections in the measured response.',
+    specs:
+      'Kit Cost: 292 USD (Budget: 500 USD) | Three Far-Field Runs | Reflections matched measured distances within about 5%',
+    tags: ['Acoustics', 'Impulse Response', 'Research'],
+    mediaLayout: 'single',
+    media: [],
+  },
+  {
     id: 'hairpin-filter',
     title: '1090 MHz 4th-Order Chebyshev Microstrip Hairpin Filter',
     category: 'rf',
